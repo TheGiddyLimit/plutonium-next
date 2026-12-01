@@ -1,3 +1,14 @@
+### v2.20.6
+
+> 2026-12-01
+
+- Improved integration with the Babele module
+  - Added translation support to Background, Feat, and Species Importers
+  - Fixed Importers attempting to translate non-text description elements
+- Improved Importer error handling in the presence of sub-import failures
+- Fixed startup crashes when attempting to load in non-dnd5e system, and added `daggerheart`, `draw-steel`, `pf2e` to allowed systems list _[this merely permits activating the module in these systems without editing the `module.json` file; most Importers are still unlikely to function]_
+- (Server) Fixed startup warning when loading Electron addon
+
 ### v2.20.5
 
 > 2026-11-19

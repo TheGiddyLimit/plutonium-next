@@ -1,3 +1,11 @@
+### v2.20.7
+
+> 2026-12-05
+
+- Updated activities and effects for _Player's Handbook (5.5e)_ content
+- Added Importer support for creating and linking region beheviour effects, where available
+- Improved compatibility with the "Currency Manager (DnD5e)" module
+
 ### v2.20.6
 
 > 2026-12-01

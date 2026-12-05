@@ -2107,5 +2107,10 @@
 		"ver": "2.20.6",
 		"date": "2026-12-01",
 		"txt": "- Improved integration with the Babele module\n  - Added translation support to Background, Feat, and Species Importers\n  - Fixed Importers attempting to translate non-text description elements\n- Improved Importer error handling in the presence of sub-import failures\n- Fixed startup crashes when attempting to load in non-dnd5e system, and added `daggerheart`, `draw-steel`, `pf2e` to allowed systems list _[this merely permits activating the module in these systems without editing the `module.json` file; most Importers are still unlikely to function]_\n- (Server) Fixed startup warning when loading Electron addon"
+	},
+	{
+		"ver": "2.20.7",
+		"date": "2026-12-05",
+		"txt": "- Updated activities and effects for _Player's Handbook (5.5e)_ content\n- Added Importer support for creating and linking region beheviour effects, where available\n- Improved compatibility with the \"Currency Manager (DnD5e)\" module"
 	}
 ]

@@ -2112,5 +2112,11 @@
 		"ver": "2.20.7",
 		"date": "2026-12-05",
 		"txt": "- Updated activities and effects for _Player's Handbook (5.5e)_ content\n- Added Importer support for creating and linking region beheviour effects, where available\n- Improved compatibility with the \"Currency Manager (DnD5e)\" module"
+	},
+	{
+		"ver": "2.21.0",
+		"date": "2026-12-25",
+		"title": "Mal Content",
+		"txt": "- Added single-document (`Actor`, `Item`) support to Content Updater:\n  - Added support for applying changes to nested embedded documents\n  - Fixed \"Skip Adding/Deleting ... Embeds\" config failing to apply\n  - Fixed various cases where IDs were not properly mapped\n  - Fixed always finding diff in description text\n  - Fixed active effect `changes` always showing junk diffs\n- Added wall data to _D&D: World of Warcraft_, _World of Warcraft: Icecrown Citadel_, and  _World of Warcraft: Deadmines Dungeon_ (thanks @ Lyra)\n- Added Item Importer metric rendering for item properties\n- Added \"Locked\"/\"Unlocked\" as options to Importer \"Token Lock Rotation\" Config options\n- Fixed Map Importer \"Chapter Name\" folderization using automatic sort order\n- Fixed Importers generating HTML in prerequisite fields\n- Fixed Creature Importer action to item mapping producing false-positives in some cases, and failing to find a match in other cases\n- (Brew) Added \"Contains AI\" filter to Importer/etc. source lists _[tagging opt-in; ymmv]_\n- (Brew) Fixed crash when using Adventure/Book Importer on adventure/book with no `@tag`s"
 	}
 ]

@@ -1,3 +1,22 @@
+## v2.21.0 — "Mal Content" edition
+
+> 2026-12-25
+
+- Added single-document (`Actor`, `Item`) support to Content Updater:
+  - Added support for applying changes to nested embedded documents
+  - Fixed "Skip Adding/Deleting ... Embeds" config failing to apply
+  - Fixed various cases where IDs were not properly mapped
+  - Fixed always finding diff in description text
+  - Fixed active effect `changes` always showing junk diffs
+- Added wall data to _D&D: World of Warcraft_, _World of Warcraft: Icecrown Citadel_, and  _World of Warcraft: Deadmines Dungeon_ (thanks @ Lyra)
+- Added Item Importer metric rendering for item properties
+- Added "Locked"/"Unlocked" as options to Importer "Token Lock Rotation" Config options
+- Fixed Map Importer "Chapter Name" folderization using automatic sort order
+- Fixed Importers generating HTML in prerequisite fields
+- Fixed Creature Importer action to item mapping producing false-positives in some cases, and failing to find a match in other cases
+- (Brew) Added "Contains AI" filter to Importer/etc. source lists _[tagging opt-in; ymmv]_
+- (Brew) Fixed crash when using Adventure/Book Importer on adventure/book with no `@tag`s
+
 ### v2.20.7
 
 > 2026-12-05

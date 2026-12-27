@@ -1,3 +1,14 @@
+### v2.21.1
+
+> 2026-12-27
+
+- Added "Clear Plutonium Flags" support for sheet items
+- Fixed crash when opening an item from the sidebar
+- Fixed Content Updater permissions not allowing players/trusted players to use the tool
+- Fixed Content Updater crash when applying diffs with required nested keys (`speed.units`, etc.)
+- Fixed Content Updater crash when applying diffs to active effects start times
+- Fixed Content Updater causing error log-spam when updating cast activities
+
 ## v2.21.0 — "Mal Content" edition
 
 > 2026-12-25
